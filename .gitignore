@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# ClipForge local state: never commit
+# settings.json holds Gemini / OpenAI / Pexels API keys
+clipforge/backend/settings.json
+clipforge/backend/library_index.json
+# per-user brand memory, reference styles and client projects
+clipforge/backend/memory/
+clipforge/backend/projects/
+# large third-party models and venvs (Seed-VC, RobustVideoMatting)
+clipforge/backend/tools/
+
+# Renders
+*.mp4
+*.mov
+!clipforge/backend/assets/**
